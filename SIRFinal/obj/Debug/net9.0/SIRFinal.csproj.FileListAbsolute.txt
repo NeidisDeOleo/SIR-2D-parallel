@@ -1,0 +1,28 @@
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\obj\Debug\net9.0\SIRFinal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\obj\Debug\net9.0\SIRFinal.AssemblyInfoInputs.cache
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\obj\Debug\net9.0\SIRFinal.AssemblyInfo.cs
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\obj\Debug\net9.0\SIRFinal.csproj.CoreCompileInputs.cache
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\bin\Debug\net9.0\SIRFinal.exe
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\bin\Debug\net9.0\SIRFinal.deps.json
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\bin\Debug\net9.0\SIRFinal.runtimeconfig.json
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\bin\Debug\net9.0\SIRFinal.dll
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\bin\Debug\net9.0\SIRFinal.pdb
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\obj\Debug\net9.0\SIRFinal.dll
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\obj\Debug\net9.0\refint\SIRFinal.dll
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\obj\Debug\net9.0\SIRFinal.pdb
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\obj\Debug\net9.0\SIRFinal.genruntimeconfig.cache
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto (1)\SIRFinal\obj\Debug\net9.0\ref\SIRFinal.dll
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\bin\Debug\net9.0\SIRFinal.exe
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\bin\Debug\net9.0\SIRFinal.deps.json
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\bin\Debug\net9.0\SIRFinal.runtimeconfig.json
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\bin\Debug\net9.0\SIRFinal.dll
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\bin\Debug\net9.0\SIRFinal.pdb
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\obj\Debug\net9.0\SIRFinal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\obj\Debug\net9.0\SIRFinal.AssemblyInfoInputs.cache
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\obj\Debug\net9.0\SIRFinal.AssemblyInfo.cs
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\obj\Debug\net9.0\SIRFinal.csproj.CoreCompileInputs.cache
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\obj\Debug\net9.0\SIRFinal.dll
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\obj\Debug\net9.0\refint\SIRFinal.dll
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\obj\Debug\net9.0\SIRFinal.pdb
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\obj\Debug\net9.0\SIRFinal.genruntimeconfig.cache
+C:\Users\default.LAPTOP-B801INGB\OneDrive - Instituto Tecnológico de Las Américas (ITLA)\Escritorio\SIR_MonteCarlo_Proyecto\SIRFinal\obj\Debug\net9.0\ref\SIRFinal.dll

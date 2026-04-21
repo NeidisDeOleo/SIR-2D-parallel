@@ -1,0 +1,38 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SIRFinal", "SIRFinal\SIRFinal.csproj", "{8BDF8C4C-EC55-48B5-8835-B35A7862610D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "final", "final", "{629778E7-FA72-1CAD-E284-DF793A4776CB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "csharp", "csharp", "{FA504492-D396-B8FF-0BD8-C7276DBBD2ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MCSIMULACION", "final\csharp\MCSIMULACION\MCSIMULACION.csproj", "{5A80048B-F36E-CEC6-54D3-8B2DEE560354}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8BDF8C4C-EC55-48B5-8835-B35A7862610D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BDF8C4C-EC55-48B5-8835-B35A7862610D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BDF8C4C-EC55-48B5-8835-B35A7862610D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BDF8C4C-EC55-48B5-8835-B35A7862610D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A80048B-F36E-CEC6-54D3-8B2DEE560354}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A80048B-F36E-CEC6-54D3-8B2DEE560354}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A80048B-F36E-CEC6-54D3-8B2DEE560354}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A80048B-F36E-CEC6-54D3-8B2DEE560354}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FA504492-D396-B8FF-0BD8-C7276DBBD2ED} = {629778E7-FA72-1CAD-E284-DF793A4776CB}
+		{5A80048B-F36E-CEC6-54D3-8B2DEE560354} = {FA504492-D396-B8FF-0BD8-C7276DBBD2ED}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45F3235B-8B39-4FAA-8BCD-F7124D172BCC}
+	EndGlobalSection
+EndGlobal

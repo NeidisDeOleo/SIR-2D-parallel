@@ -1,0 +1,6 @@
+cores,tiempo_s,speedup,eficiencia_pct,tipo
+1,0.3843,1.0,100.0,real
+1,0.3364,1.1423,114.23,real
+2,0.4288,0.8962,44.81,real
+4,0.1825,2.1053,52.63,amdahl
+8,0.1489,2.5806,32.26,amdahl
